@@ -6,7 +6,7 @@
 [![MITRE ATT&CK](https://img.shields.io/badge/Framework-MITRE%20ATT%26CK%C2%AE%20for%20ICS-red.svg)](https://attack.mitre.org/matrices/ics/)
 [![Tests](https://img.shields.io/badge/Tests-22%20passed%20%7C%20100%25%20coverage-success.svg)]()
 
-An enterprise-grade, medium-interaction **Industrial Control System (ICS/SCADA) Honeypot** designed to detect, engage, and profile threat actors probing critical infrastructure. 
+A medium-interaction **Industrial Control System (ICS/SCADA) Honeypot** designed to detect, engage, and profile threat actors probing critical infrastructure. 
 
 Simulates authentic **Modbus TCP**, **DNP3 (IEEE 1815)**, and **MQTT** field devices coupled to an interactive **physical process simulation engine** (substation transformer model) that dynamically reflects actuator commands and thermodynamic drift.
 
@@ -59,7 +59,7 @@ Built in **pure Python (Standard Library only)** with zero third-party dependenc
 
 ---
 
-## ⚡ Engineering Highlights & 10/10 CV Features
+## Engineering Highlights
 
 ### 1. Interactive Physical Process Simulation
 Real-world attackers and automated fingerprinting tools identify low-interaction honeypots within seconds because register values are static constants. This honeypot implements a real-time **Substation Transformer Simulation Loop**:
